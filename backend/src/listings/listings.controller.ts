@@ -25,7 +25,9 @@ export class ListingsController {
     @Query('page') page?: string,
     @Query('pageSize') pageSize?: string,
   ) {
-    const types = (type ?? 'STAYS')
+    // `?type=` arrives as an empty string from the stay-type filter, and `??` lets it
+    // through — that used to build `{ in: [] }` and quietly match no listings at all.
+    const types = (type || 'STAYS')
       .split(',')
       .flatMap((t) => (t === 'STAYS' ? STAY_TYPES : [t as ListingType]))
       .filter((t) => Object.values(ListingType).includes(t));
