@@ -134,6 +134,7 @@ export class PlannerService {
 
     // ---- stay ----
     let stay: TripPlan['stay'] = null;
+    let stayTotal: number | null = null;
     let alternatives: TripPlan['alternatives'] = [];
     if (nights > 0) {
       const options = dest.listings
@@ -166,6 +167,7 @@ export class PlannerService {
           verified: true,
           refId: pick.l.id,
         });
+        stayTotal = round(pick.total);
         alternatives = options
           .filter((o) => o.l.id !== pick.l.id)
           .slice(0, 3)
@@ -297,7 +299,11 @@ export class PlannerService {
     if (budget !== null && !withinBudget) {
       suggestions.push(`This plan is ৳${(total - budget).toLocaleString('en-IN')} over your budget.`);
       if (style !== 'budget') suggestions.push('Switch to the Budget style to pick cheaper stays and transport.');
-      if (alternatives.length) suggestions.push(`A cheaper stay: ${alternatives[0].title} (৳${alternatives[0].total.toLocaleString('en-IN')}).`);
+      // alternatives are sorted cheapest first, but on the budget style the picked stay is
+      // already the cheapest one — so take the first that actually undercuts it, if any.
+      const picked = stayTotal;
+      const cheaper = picked === null ? undefined : alternatives.find((a) => a.total < picked);
+      if (cheaper) suggestions.push(`A cheaper stay: ${cheaper.title} (৳${cheaper.total.toLocaleString('en-IN')}).`);
     }
     if (report.status === 'BLOCKED') {
       suggestions.unshift('Some dates break an active rule or closure — adjust dates before booking.');
