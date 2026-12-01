@@ -1,0 +1,11 @@
+﻿destination,name,description,terrain,hours,tags,segments
+coxs-bazar,Marine Drive coastal ride,The 80 km sea-side road south of town.,paved,5,"[""daylight""]","[[""Kolatoli"",""Himchari"",12,true],[""Himchari"",""Inani"",15,true],[""Inani"",""Patuartek"",8]]"
+coxs-bazar,Ramu heritage loop,Monasteries and the reclining Buddha.,paved,3,[],"[[""Kolatoli"",""Ramu"",16],[""Ramu"",""Kolatoli"",16]]"
+saint-martin,Island circuit walk,Walk or cycle around the island.,island,4,"[""low-tide""]","[[""Jetty Ghat"",""West Beach"",1.5,true],[""West Beach"",""Konapara"",2.5],[""Konapara"",""Chera Dwip"",3]]"
+sajek-valley,Sajek ridge walk,Along the ridge from the cottages to Konglak.,hill,3,"[""steep""]","[[""Ruilui Para"",""Sajek Helipad"",0.8,true],[""Sajek Helipad"",""Konglak Para"",2]]"
+bandarban,Nilgiri – Chimbuk hill drive,Bangladesh's most scenic hill road.,hill,6,"[""jeep""]","[[""Bandarban town"",""Meghla"",4],[""Meghla"",""Chimbuk"",26,true],[""Chimbuk"",""Nilgiri"",20]]"
+bandarban,Town highlights,Golden Temple and Nilachal.,paved,3,[],"[[""Bandarban town"",""Golden Temple"",4],[""Golden Temple"",""Nilachal"",6]]"
+sylhet,Jaflong highway day trip,North-east along the Sylhet–Tamabil road to the Piyain river.,paved,8,"[""daylight""]","[[""Sylhet City"",""Jaintiapur"",42,true],[""Jaintiapur"",""Jaflong"",18]]"
+sylhet,Ratargul & Lalakhal loop,"Swamp forest in the morning, turquoise river in the afternoon.",paved,8,"[""boat""]","[[""Sylhet City"",""Ratargul"",26,true],[""Ratargul"",""Sarighat (Lalakhal)"",45],[""Sarighat (Lalakhal)"",""Sylhet City"",37]]"
+rangamati,Kaptai Lake boat circuit,"Engine-boat loop to the waterfall, an island lunch and the monastery.",lake,6,"[""boat"",""daylight""]","[[""Reserve Bazar ghat"",""Shuvolong"",25,true],[""Shuvolong"",""Rajban Vihara"",22],[""Rajban Vihara"",""Hanging Bridge"",3]]"
+rangamati,Town highlights,"Hanging bridge, the cultural institute museum and the Chakma palace.",paved,3,[],"[[""Rangamati Town"",""Tribal Cultural Institute"",3],[""Tribal Cultural Institute"",""Hanging Bridge"",4],[""Hanging Bridge"",""Rajban Vihara"",5]]"

@@ -1,0 +1,6 @@
+﻿key,value
+site,"{""name"":""Sagar Pahar"",""tagline"":""AI travel agent for Bangladesh"",""description"":""Plan, check and book trips to Cox's Bazar, Saint Martin, Sajek, Bandarban, Sylhet and Rangamati in one conversation — with real seasonal rules, transparent prices and nothing booked without your approval.""}"
+contact,"{""phone"":""+880 1700-000000"",""email"":""support@sagarpahar.omei.app"",""address"":""Dhanmondi, Dhaka 1209, Bangladesh"",""hours"":""Saturday – Thursday, 9:00 AM – 9:00 PM""}"
+social,"{""facebook"":""https://facebook.com/"",""instagram"":""https://instagram.com/"",""youtube"":""https://youtube.com/"",""linkedin"":""https://linkedin.com/""}"
+home,"{""heroKicker"":""Agentic AI travel for Bangladesh"",""heroTitle"":""Plan your trip to"",""heroSubtitle"":""AI-planned, rule-aware and approval-controlled — in one conversation."",""announcement"":""Saint Martin is open 1 Nov – 15 Mar with overnight stays all season (QR travel pass + Tk100 fee). Sajek is closed to tourists since 11 Oct — no reopening date yet.""}"
+footer,"{""about"":""Sagar Pahar is an AI travel agent for Bangladesh — from the sea (sagar) to the hills (pahar). We plan rule-checked trips and book only what you approve."",""disclaimer"":""SE331 Capstone prototype — sample listings and reviews, simulated (sandbox) payments.""}"
