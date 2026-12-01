@@ -1,0 +1,9 @@
+import type { Metadata } from "next";
+import AuthForm from "@/components/site/AuthForm";
+
+export const metadata: Metadata = { title: "Create account" };
+
+export default async function RegisterPage({ searchParams }: { searchParams: Promise<{ next?: string }> }) {
+  const { next } = await searchParams;
+  return <AuthForm mode="register" next={next} />;
+}
