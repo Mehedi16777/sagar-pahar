@@ -1,0 +1,21 @@
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    container_name: sagar_pahar_db
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: sagar
+      POSTGRES_PASSWORD: sagar_dev_pass
+      POSTGRES_DB: sagar_pahar
+    ports:
+      - "5433:5432"
+    volumes:
+      - sagar_pahar_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U sagar -d sagar_pahar"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  sagar_pahar_pgdata:
