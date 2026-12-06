@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Outfit, Noto_Sans_Bengali } from "next/font/google";
 import { AntdRegistry } from "@ant-design/nextjs-registry";
 import { AuthProvider } from "@/lib/auth";
+import { SpeedInsights } from "@vercel/speed-insights/next";
 import "./globals.css";
 
 const outfit = Outfit({
@@ -37,6 +38,7 @@ export default function RootLayout({
         <AntdRegistry>
           <AuthProvider>{children}</AuthProvider>
         </AntdRegistry>
+        <SpeedInsights />
       </body>
     </html>
   );
